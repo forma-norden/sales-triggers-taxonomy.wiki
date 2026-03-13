@@ -1,7 +1,7 @@
----
-name: sales-triggers-taxonomy
-description: Comprehensive framework for identifying, scoring, and messaging B2B sales triggers. Use when the user asks what events indicate someone is ready to buy, how to detect intent, how to prioritize intent data, or how to map a message to a specific trigger event. Also triggers on "buying signal", "intent data", "trigger mapping", "when to reach out", "job change trigger".
----
+> **Agent Skill:** `sales-triggers-taxonomy`
+> 
+> **Description:** Comprehensive framework for identifying, scoring, and messaging B2B sales triggers. Use when the user asks what events indicate someone is ready to buy, how to detect intent, how to prioritize intent data, or how to map a message to a specific trigger event. Also triggers on "buying signal", "intent data", "trigger mapping", "when to reach out", "job change trigger".
+
 
 ## Setup (Run Once Per Session)
 
